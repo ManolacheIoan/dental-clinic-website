@@ -12,10 +12,10 @@ export const site = {
   area: "Cartierul Țiglina, Galați",
   areaNote: "Ușor de găsit, cu parcare în apropiere. Indicațiile exacte le primești la confirmarea programării.",
   phone: {
-    display: "0236 000 456",
-    href: "tel:+40236000456",
+    display: "0236 XXX XXX",
+    href: "tel:+40700000000",
   },
-  email: "programari@zambetmare.example",
+  email: "programari@exemplu.ro",
   hours: [
     { days: "Luni – Vineri", time: "09:00 – 19:00" },
     { days: "Sâmbătă", time: "09:00 – 13:00" },
